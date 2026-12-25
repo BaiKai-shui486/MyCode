@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyCode</string>
+    <string name="list_title">code-server 列表</string>
+    <string name="add">新增</string>
+    <string name="edit">编辑</string>
+    <string name="delete">删除</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="name_label">名称</string>
+    <string name="port_label">端口（1024-65535）</string>
+    <string name="password_label">密码（可留空）</string>
+    <string name="name_hint">例如：笔记本开发环境</string>
+    <string name="port_hint">例如：8080</string>
+    <string name="password_hint">code-server 登录密码</string>
+    <string name="empty_hint">还没有配置，点右上角「新增」添加一台 code-server</string>
+    <string name="err_name_empty">名称不能为空</string>
+    <string name="err_port_invalid">端口需在 1024-65535 之间</string>
+</resources>

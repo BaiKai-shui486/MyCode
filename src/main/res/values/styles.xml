@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 列表页/启动页主题（米白纸感，状态栏与页面统一） -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#2B2622</item>
+        <item name="android:colorPrimaryDark">#2B2622</item>
+        <item name="android:colorAccent">#E8833A</item>
+        <item name="android:statusBarColor">#F6EFDF</item>
+        <item name="android:windowBackground">#F6EFDF</item>
+    </style>
+
+    <!-- 会话页主题：沉浸式，状态栏透明，WebView 顶到屏幕最上方 -->
+    <style name="SessionTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#1E1E1E</item>
+        <item name="android:colorPrimaryDark">#1E1E1E</item>
+        <item name="android:colorAccent">#1E88E5</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">#1E1E1E</item>
+    </style>
+</resources>

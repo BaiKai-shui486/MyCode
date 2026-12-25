@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_popup"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="使用说明"
+        android:textColor="#2B2622"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:lineSpacingExtra="6dp"
+        android:textColor="#5A5044"
+        android:textSize="13sp"
+        android:text="1. 点右上角「新增」添加一台 code-server，填名称、端口和密码。\n\n2. 点卡片进入对应会话，自动打开 127.0.0.1:端口。\n\n3. 长按卡片可编辑或删除。\n\n4. 先在 Termux 把远端 code-server 端口映射到本机（命令示例见下），端口与新增时填写的保持一致。\n\n5. 点气泡以外区域即可关闭本说明。" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="映射命令示例"
+        android:textColor="#8A7F6E"
+        android:textSize="12sp" />
+
+    <TextView
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_input_hand"
+        android:fontFamily="monospace"
+        android:lineSpacingExtra="4dp"
+        android:padding="10dp"
+        android:textColor="#2B2622"
+        android:textSize="12.5sp"
+        android:text="ssh -L 8080:localhost:8080\nuser@192.168.1.1" />
+
+</LinearLayout>
